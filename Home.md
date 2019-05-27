@@ -12,8 +12,8 @@
 Carrito a Control Remoto (RC-Car)
  
 ### Realizado por:
-David Robles Vargas 2019046824
-#Enrique (Abandonó)
+* David Robles Vargas 2019046824
+* Enrique (Abandonó)
  
 ### Profesor:
 Master Pedro Gutiérrez García.
