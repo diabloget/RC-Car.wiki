@@ -15,3 +15,6 @@ En el caso de que haya dificultad para la lectura de alguno de los diagramas, se
 ### Roles
 Nótese que el proyecto quedó individual debido a el abandono de uno de sus integrantes, por lo que los roles a continuación se le adjuntan al único miembro restante.
 ![Diagrama de Venn con los Roles](https://github.com/diabloget/RC-Car/blob/master/Diagrama%20de%20Venn%20Roles.png)
+
+### Fechas de entregables
+![Fechas de entregables diagrama](https://github.com/diabloget/RC-Car/blob/master/Fechas%20de%20entregables.png)
