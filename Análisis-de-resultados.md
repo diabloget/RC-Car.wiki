@@ -6,6 +6,8 @@ En el caso de que haya dificultad para la lectura de alguno de los diagramas, se
 ### Plan de Pruebas
 ![Diagrama de Pruebas](https://github.com/diabloget/RC-Car/blob/master/Diagrama%20de%20pruebas.png)
 
+### Reglas de Grupo
+![Reglas de grupo diagrama](https://github.com/diabloget/RC-Car/blob/master/Reglas%20de%20grupo.png)
 ### Actividades
 ![Diagrama de Actividades](https://github.com/diabloget/RC-Car/blob/master/Actividades%20Diagrama.png)
 
