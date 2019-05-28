@@ -6,3 +6,6 @@
 
 ### Actividades
 ![Diagrama de Actividades](https://github.com/diabloget/RC-Car/blob/master/Actividades%20Diagrama.png)
+
+### Roles
+Nótese que el proyecto quedó individual debido a el abandono de uno de sus integrantes, por lo que los roles a continuación se le adjuntan al único miembro restante.
