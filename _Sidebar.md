@@ -1,6 +1,6 @@
 *[Presentación](https://github.com/diabloget/RC-Car/wiki/Home)
 
-*[Descripción del problema](https://github.com/diabloget/2048proyecto/wiki/Descripci%C3%B3n-del-Problema)
+*[Concluciones - Descripción del problema](https://github.com/diabloget/RC-Car/wiki/Conclusiones---Descripci%C3%B3n-del-problema)
 
 *[Planificación y administración del proyecto](https://github.com/diabloget/2048proyecto/wiki/Planificaci%C3%B3n-y-administraci%C3%B3n-del-proyecto)
 
