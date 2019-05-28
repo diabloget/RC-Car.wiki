@@ -1,3 +1,5 @@
+En el caso de que haya dificultad para la lectura de alguno de los diagramas, se recomienda usar el comando ctrl + la rueda del mouse con el fín de aumentar el tamaño de la página y hacerla más fácil de leer.
+
 ### Diagrama de Módulos
 ![Diagrama de módulos](https://github.com/diabloget/RC-Car/blob/master/Untitled%20Diagram.png)
 
