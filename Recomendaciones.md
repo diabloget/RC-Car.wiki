@@ -9,3 +9,6 @@ A la hora de escoger como hacer la estructura del carro se perdió muchísimo ti
 
 ### Componentes del circuito
 Es recomendable hacer una lista con todo lo que se necesita y comprar incluso más de los componentes que se puedan dañar con facilidad, todo con el fin de conseguir todo lo necesario en una única compra y no perder tiempo por no tener lo necesario o tener que ir de nuevo a comprar algo que se dañó o se olvidó en la compra anterior.
+
+### No confiarse
+Se creía que la progra estaba casi concluída y no iba a suponer mayor reto, pero al estar solo en el proyecto y tener que dedicarme a todo, hizo de la progra una tarea mucho más pesada de lo que se esperó inicialmente.
