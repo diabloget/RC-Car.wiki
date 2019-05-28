@@ -8,3 +8,4 @@
 1. **Github:** https://github.com/santigr17/FormulaE_CE_TEC-.git
 
 * En el caso de los diagramas se usó la página draw.io para realizarlos.
+1. **Draw.io:** https://www.draw.io/
