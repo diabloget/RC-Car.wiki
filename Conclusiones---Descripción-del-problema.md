@@ -2,12 +2,11 @@ El proyecto consiste en armar un circuito con un NodeMCU, el cual nos permitirá
 Una vez logrado lo anterior, todo debe estar sobre una estructura (el carro directamente), que permita a los motores mover dicha estructura hacia delante, atrás o doblar hacia la derecha o la izquierda.
 
 ### El carro o estructura.
-Se debió de obtener una estructura en donde colocar el circuito, que permita a éste mover ruedas mediante los motores y a su vez también dar una dirección a la estructura.
+Se debió de obtener una estructura en donde colocar el circuito, que permita a éste mover ruedas mediante los motores y a su vez también dar una dirección.
 ![Carro en madera](https://github.com/diabloget/RC-Car/blob/master/20190522_182919.jpg)
+Misma que se cambió de forma posterior por una más ligera en acrílico y además personalizada.
 **Nueva Estructura**
 ![Carro en Acrílico](https://github.com/diabloget/RC-Car/blob/master/WhatsApp%20Image%202019-06-03%20at%2012.31.37%20PM.jpeg)
-
-Misma que se cambió de forma posterior por una más ligera en acrílico y además personalizada.
 
 ### Circuito.
 Se debió comprar todos los componentes necesarios para armar el circuito, además de colocarlos sobre una protoboard y así poder empezar con los arreglos en arduino para el NodeMCU.
