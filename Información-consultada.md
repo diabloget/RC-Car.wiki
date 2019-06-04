@@ -5,7 +5,7 @@
 3. **LM7805:** https://electronicsforu.com/resources/learn-electronics/7805-ic-voltage-regulator
 
 * Se consultó el pdf dado por el profesor con el fin de armar el circuito de la misma manera que se indicaba allí y también se consultó el gibhub dado por dicho documento para hacer uso de los archivos allí presentes. 
-1. **Github:** https://github.com/santigr17/FormulaE_CE_TEC-.git
+1. **Github:** https://github.com/santigr17/FormulaE_CE_TEC-.git Autor: Santiago Gamboa.
 
 * En el caso de los diagramas se usó la página draw.io para realizarlos.
 1. **Draw.io:** https://www.draw.io/
